@@ -1,0 +1,108 @@
+{
+  "nativeLine": "ఇంగ్లీష్ పర్ఫెక్ట్‌గా మాట్లాడాల్సిన అవసరం లేదు.",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Cloud mode turns spoken Kannada, Telugu, Hindi, Tamil or Malayalam, including speech mixed with English, into written English.",
+      "factIds": [
+        "F05"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "LemmeType is on the App Store for iPhone and iPad.",
+      "factIds": [
+        "F01",
+        "F11"
+      ]
+    }
+  ],
+  "demo": {
+    "spoken": "రేపు మీటింగ్ ని 3 కి postpone చేద్దాం, client కి కూడా చెప్పండి",
+    "written": "Let's postpone tomorrow's meeting to 3. Please let the client know too.",
+    "claimIds": [
+      "C1"
+    ]
+  },
+  "cover": {
+    "badge": "Cloud mode",
+    "headline": "Speak Telugu. Send English.",
+    "accent": "Send English.",
+    "sub": "Cloud mode turns Telugu, Kannada, Hindi, Tamil or Malayalam, even mixed with English, into written English.",
+    "topNote": null,
+    "claimIds": [
+      "C1"
+    ],
+    "features": [
+      {
+        "icon": "translate",
+        "title": "5 Indian languages",
+        "text": "Kannada, Telugu, Hindi, Tamil, Malayalam",
+        "claimIds": [
+          "C1"
+        ]
+      },
+      {
+        "icon": "mic",
+        "title": "Mix freely",
+        "text": "Telugu and English in one sentence",
+        "claimIds": [
+          "C1"
+        ]
+      },
+      {
+        "icon": "sparkles",
+        "title": "On the App Store",
+        "text": "For iPhone and iPad",
+        "claimIds": [
+          "C2"
+        ]
+      }
+    ]
+  },
+  "poster": {
+    "slides": []
+  },
+  "reel": {
+    "hook": [
+      "Myth: you need",
+      "perfect English"
+    ],
+    "shout": "Nope!",
+    "headline": [
+      "Speak Telugu.",
+      "Send English."
+    ],
+    "ctaTitle": "Try Cloud mode.",
+    "claimIds": [
+      "C1",
+      "C2"
+    ],
+    "youtubeTitle": "Myth: voice typing needs perfect English #Shorts"
+  },
+  "caption": {
+    "text": "ఇంగ్లీష్ పర్ఫెక్ట్‌గా మాట్లాడాల్సిన అవసరం లేదు.\n\nMyth: voice typing only works if you speak perfect English.\nFact: LemmeType's Cloud mode turns spoken Telugu, Kannada, Hindi, Tamil or Malayalam, even mixed with English, into written English.\n\nSpeak your language. Send it in English.",
+    "claimIds": [
+      "C1"
+    ]
+  },
+  "hashtags": [
+    "#lemmetype",
+    "#telugu",
+    "#voicetyping",
+    "#mythbuster",
+    "#workinenglish",
+    "#indianprofessionals",
+    "#codemixing"
+  ],
+  "cta": "Say your next message in your own language. Link in bio.",
+  "article": {
+    "title": "Myth: voice typing only works if you speak perfect English",
+    "slug": "myth-perfect-english",
+    "markdown": "There is a common belief about voice typing: it only works if you speak perfect English. Clear accent, full sentences, no switching languages halfway through.\n\nFor a lot of Indian professionals, that's not how thinking works. You might plan your day in Telugu, explain a problem to a colleague in Kannada, or vent about a deadline in Hindi, and then sit down to write the same thing in English for an email or a team chat.\n\n## The myth\n\n\"I'll have to say it in proper English, or it won't come out right.\"\n\nSo people translate in their head first, then dictate, then fix it. Or they give up and type.\n\n## The fact\n\nLemmeType's Cloud mode turns spoken Kannada, Telugu, Hindi, Tamil or Malayalam, including speech mixed with English, into written English.\n\nThat means you can say it the way it comes to you. For example, in Telugu mixed with English:\n\n> \"రేపు మీటింగ్ ని 3 కి postpone చేద్దాం, client కి కూడా చెప్పండి\"\n\nAnd get this in English:\n\n> \"Let's postpone tomorrow's meeting to 3. Please let the client know too.\"\n\nNo mental translation step. No pretending you think in English when you don't.\n\n## Why this matters\n\nWriting in a second language takes effort, even for people who use English every day at work. The effort isn't in the ideas. It's in the translation. When you can skip that step, you write more, you reply faster, and your messages sound more like you.\n\nIt's also more natural. Most of us already mix languages when we talk. Code-mixed speech is how many teams in India actually communicate, so a tool for writing at work should handle it.\n\n## Try it this week\n\nPick one message a day that you'd normally translate in your head before typing:\n\n1. Open LemmeType and switch to Cloud mode.\n2. Say it in your own language, mixed with English if that's how it comes out.\n3. Read the English version and send it.\n\nBy the end of the week you'll know whether it saves you time. Speak your language, send it in English.\n\nLemmeType is on the App Store for iPhone and iPad.",
+    "claimIds": [
+      "C1",
+      "C2"
+    ]
+  }
+}

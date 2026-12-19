@@ -1,0 +1,67 @@
+{
+  "format": "junior-senior",
+  "title": "Junior freezes over a client reply",
+  "hook": "When the client wants a reply now",
+  "characters": [
+    {
+      "id": "A",
+      "name": "Karthik",
+      "role": "junior software engineer, 23",
+      "look": "Slim South Indian man, 23, medium-brown skin, short neat black hair, light stubble, thin black rectangular glasses, plain light-blue cotton shirt with sleeves rolled to the elbow, black office ID card on a red lanyard, silver wristwatch on left wrist.",
+      "voice": "soft-spoken, a little nervous, light Telugu accent, Indian English"
+    },
+    {
+      "id": "B",
+      "name": "Priya",
+      "role": "senior engineer and team lead, 31",
+      "look": "Indian woman, 31, warm brown skin, shoulder-length wavy black hair tucked behind one ear, small gold stud earrings, mustard-yellow kurta with thin white print, black office ID card on a red lanyard, holding a white coffee mug.",
+      "voice": "calm, friendly, confident, Indian English with a few Telugu words"
+    }
+  ],
+  "setting": "Open-plan IT office in Hyderabad on a weekday afternoon. Karthik sits at a grey desk with a laptop and an iPhone; a green potted plant and a whiteboard with sticky notes behind him. Soft daylight from big windows on the left, other colleagues blurred in the background.",
+  "claims": [
+    { "id": "C1", "text": "Cloud mode turns spoken Telugu mixed with English into written English.", "factIds": ["F05"] },
+    { "id": "C2", "text": "You can switch the written text to a Professional tone.", "factIds": ["F06"] },
+    { "id": "C3", "text": "LemmeType Pro has a 7-day free trial.", "factIds": ["F09"] }
+  ],
+  "scenes": [
+    {
+      "shot": "handheld medium close-up of Karthik at his desk, slight sway",
+      "action": "Karthik stares at his iPhone, types two words, deletes them, and rubs his forehead.",
+      "lines": [{ "who": "A", "line": "Client wants an update in English. I don't know how to put it." }],
+      "phoneScreen": "a chat with a client message: 'Any update on the release?'",
+      "endsOn": "Karthik looks up from the phone with a worried face as Priya walks up beside his desk holding her mug.",
+      "claimIds": []
+    },
+    {
+      "shot": "handheld two-shot, Priya standing at the side of Karthik's desk",
+      "action": "Priya leans in to look at his phone and smiles.",
+      "lines": [{ "who": "B", "line": "Just say it in Telugu, the way you'd tell me." }],
+      "phoneScreen": null,
+      "endsOn": "Karthik lifts the iPhone close to his mouth, Priya watching over his shoulder.",
+      "claimIds": ["C1"]
+    },
+    {
+      "shot": "handheld close shot of Karthik speaking into the iPhone, Priya out of focus behind",
+      "action": "Karthik speaks into the phone naturally, more relaxed now.",
+      "lines": [{ "who": "A", "line": "Release ki inko two days padutundi, testing finish avvagane cheptanu." }],
+      "phoneScreen": "LemmeType listening, a waveform moving",
+      "endsOn": "Karthik lowers the phone and both look at the screen.",
+      "claimIds": ["C1"]
+    },
+    {
+      "shot": "over-the-shoulder shot onto the iPhone screen, then back to their faces",
+      "action": "Clean English text appears; Priya taps Professional and the text changes. Karthik's eyebrows go up.",
+      "lines": [{ "who": "B", "line": "Now tap Professional. Done, send it." }],
+      "phoneScreen": "'The release needs two more days. I'll update you once testing is complete.'",
+      "endsOn": "Karthik taps send and leans back with relief, Priya sipping her coffee.",
+      "claimIds": ["C1", "C2"]
+    }
+  ],
+  "caption": {
+    "text": "Thinking in Telugu, replying in English? Say it the way you'd tell a friend. LemmeType's Cloud mode writes it in English, and Professional tone makes it client-ready. Pro has a 7-day free trial. Link in bio.\n\nCharacters are AI-generated.",
+    "claimIds": ["C1", "C2", "C3"]
+  },
+  "hashtags": ["#lemmetype", "#voicetotext", "#telugu", "#itlife", "#officelife", "#iphoneapps", "#indianprofessionals"],
+  "youtubeTitle": "Junior freezes over a client reply, senior shows the trick #Shorts"
+}

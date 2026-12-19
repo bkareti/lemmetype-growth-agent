@@ -1,0 +1,135 @@
+{
+  "nativeLine": null,
+  "claims": [
+    {
+      "id": "C1",
+      "text": "You can start dictating from anywhere with the iPhone Action Button.",
+      "factIds": [
+        "F02"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "LemmeType needs iOS 26 or later.",
+      "factIds": [
+        "F10"
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "LemmeType is on the App Store for iPhone and iPad.",
+      "factIds": [
+        "F01",
+        "F11"
+      ]
+    }
+  ],
+  "demo": {
+    "spoken": "hey team quick update, the client call moved to Thursday and I'll send the deck tonight",
+    "written": "Hey team, quick update: the client call moved to Thursday, and I'll send the deck tonight.",
+    "claimIds": [
+      "C1"
+    ]
+  },
+  "cover": {
+    "badge": "Action Button",
+    "headline": "One press. Start talking.",
+    "accent": "Start talking.",
+    "sub": "Put LemmeType on your iPhone's Action Button and dictate from anywhere.",
+    "topNote": null,
+    "claimIds": [
+      "C1"
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "One press",
+        "text": "Start dictating from anywhere",
+        "claimIds": [
+          "C1"
+        ]
+      },
+      {
+        "icon": "mic",
+        "title": "Just talk",
+        "text": "Say your update the way you'd say it",
+        "claimIds": [
+          "C1"
+        ]
+      },
+      {
+        "icon": "trial",
+        "title": "iOS 26 or later",
+        "text": "Free on the App Store",
+        "claimIds": [
+          "C2",
+          "C3"
+        ]
+      }
+    ]
+  },
+  "poster": {
+    "slides": [
+      {
+        "headline": "Between meetings?",
+        "body": "Press the Action Button, say your update, send it. No hunting for an app.",
+        "claimIds": [
+          "C1"
+        ]
+      },
+      {
+        "headline": "Set it once",
+        "body": "Needs iOS 26 or later. Get LemmeType on the App Store.",
+        "claimIds": [
+          "C2",
+          "C3"
+        ]
+      }
+    ]
+  },
+  "reel": {
+    "hook": [
+      "Typing updates",
+      "between meetings?"
+    ],
+    "shout": "Press and talk!",
+    "headline": [
+      "One press.",
+      "Start talking."
+    ],
+    "ctaTitle": "Set it once.",
+    "claimIds": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "youtubeTitle": "Dictate from anywhere with one press of the Action Button #Shorts"
+  },
+  "caption": {
+    "text": "Long update to send between meetings? Don't type it.\n\nPut LemmeType on your iPhone's Action Button. One press and you're dictating, from anywhere. Needs iOS 26 or later.",
+    "claimIds": [
+      "C1",
+      "C2"
+    ]
+  },
+  "hashtags": [
+    "#lemmetype",
+    "#voicetyping",
+    "#iphonetips",
+    "#actionbutton",
+    "#productivity",
+    "#worklife",
+    "#indianprofessionals"
+  ],
+  "cta": "Get LemmeType on the App Store. Link in bio.",
+  "article": {
+    "title": "One press, then talk: using the Action Button to stop typing long updates",
+    "slug": "action-button-dictation",
+    "markdown": "Typing a long update on your phone between two meetings is a small daily tax. You open the app, find the chat, peck out three lines, fix the autocorrect, and you're already late for the next call. If you do that five or six times a day, it adds up.\n\nHere is a simpler habit: put LemmeType on your iPhone's Action Button and talk instead.\n\n## Why the Action Button\n\nThe Action Button is the one key on your iPhone you can press without looking. With LemmeType set on it, you can start dictating from anywhere. You don't need to unlock a workflow or hunt for an app icon. Press, speak, done.\n\nThat matters most in the moments when typing is hardest:\n\n- Walking from one meeting room to the next\n- Standing in a metro or an auto with one hand free\n- Right after a call, when the action items are still fresh in your head\n\n## How to make it a habit\n\nSet it once. After that, try a simple rule for one week: any message longer than a sentence starts with a press of the Action Button.\n\nA few things that help:\n\n1. **Say it the way you'd say it to a colleague.** You don't need to speak like you're writing. Just talk.\n2. **Keep it to one thought per message.** Short updates are easier to read and easier to dictate.\n3. **Read it once before you send.** It takes two seconds and keeps you in control of what goes out.\n\n## What you need\n\nLemmeType runs on iPhone and iPad and needs iOS 26 or later. If your iPhone has an Action Button and is on iOS 26, you're ready.\n\n## Try it today\n\nPick the next update you would normally type, maybe the summary after your next call, and say it instead. Most people find the first one feels odd and the third one feels normal.\n\nGet LemmeType on the App Store and set it on your Action Button. One press, and your next update is already written.",
+    "claimIds": [
+      "C1",
+      "C2",
+      "C3"
+    ]
+  }
+}

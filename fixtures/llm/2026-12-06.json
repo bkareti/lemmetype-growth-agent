@@ -1,0 +1,120 @@
+{
+  "nativeLine": null,
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Clean mode removes filler words like um, uh and you know.",
+      "factIds": [
+        "F03"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Clean mode applies your mid-sentence corrections.",
+      "factIds": [
+        "F04"
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "LemmeType is on the App Store for iPhone and iPad.",
+      "factIds": [
+        "F01",
+        "F11"
+      ]
+    }
+  ],
+  "demo": {
+    "spoken": "[um] [so] [uh] the design review is at [5,] [no] [wait,] 6, and [uh] can everyone bring their notes, [you] [know]",
+    "written": "The design review is at 6. Can everyone bring their notes?",
+    "claimIds": [
+      "C1",
+      "C2"
+    ]
+  },
+  "cover": {
+    "badge": "Clean mode",
+    "headline": "Say it messy. Send it clean.",
+    "accent": "Send it clean.",
+    "sub": "Clean mode removes the ums and uhs and applies the correction you made mid-sentence.",
+    "topNote": null,
+    "claimIds": [
+      "C1",
+      "C2"
+    ],
+    "features": [
+      {
+        "icon": "eraser",
+        "title": "Drops the fillers",
+        "text": "um, uh, you know: gone",
+        "claimIds": [
+          "C1"
+        ]
+      },
+      {
+        "icon": "undo",
+        "title": "Keeps your correction",
+        "text": "“5, no wait, 6” becomes 6",
+        "claimIds": [
+          "C2"
+        ]
+      },
+      {
+        "icon": "sparkles",
+        "title": "On the App Store",
+        "text": "For iPhone and iPad",
+        "claimIds": [
+          "C3"
+        ]
+      }
+    ]
+  },
+  "poster": {
+    "slides": []
+  },
+  "reel": {
+    "hook": [
+      "What you said",
+      "vs what got sent"
+    ],
+    "shout": "Watch the ums go!",
+    "headline": [
+      "Say it messy.",
+      "Send it clean."
+    ],
+    "ctaTitle": "Talk naturally.",
+    "claimIds": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "youtubeTitle": "Say it messy, send it clean: Clean mode before and after #Shorts"
+  },
+  "caption": {
+    "text": "Before: “um so uh the design review is at 5, no wait, 6…”\nAfter: “The design review is at 6.”\n\nClean mode removes the filler words and applies your mid-sentence corrections, so you can talk naturally and still send something clean.",
+    "claimIds": [
+      "C1",
+      "C2"
+    ]
+  },
+  "hashtags": [
+    "#lemmetype",
+    "#voicetyping",
+    "#beforeandafter",
+    "#worksmarter",
+    "#productivity",
+    "#officelife",
+    "#indianprofessionals"
+  ],
+  "cta": "Try Clean mode on your next update. Link in bio.",
+  "article": {
+    "title": "Before and after: what Clean mode does to a real voice note",
+    "slug": "clean-mode-before-after",
+    "markdown": "Most of us don't talk the way we write. We say \"um\" and \"uh\". We start a sentence, change our mind halfway and correct ourselves. That's normal speech, and it's exactly why so many voice-typed messages look messy when they arrive.\n\nLemmeType's Clean mode is built for the way people actually talk.\n\n## Before\n\nHere is a voice note as someone might really say it:\n\n> \"um so uh the design review is at 5, no wait, 6, and uh can everyone bring their notes, you know\"\n\nIf you sent that as-is, your team would have to read past the filler and work out which time you meant.\n\n## After\n\nWith Clean mode, what you say becomes:\n\n> \"The design review is at 6. Can everyone bring their notes?\"\n\nTwo things happened there.\n\n**Filler words are removed.** The \"um\", \"uh\" and \"you know\" are gone, so the message reads like you typed it carefully.\n\n**Your correction is applied.** You said \"at 5, no wait, 6\". Clean mode applies the mid-sentence correction, so only \"6\" makes it into the message. You don't have to stop, delete and start again.\n\n## Why this matters at work\n\nMessages at work get read quickly, often on a phone, often between other things. A clean message gets understood the first time. A messy one gets a reply asking \"5 or 6?\", and now you're spending more time on it than if you had typed it.\n\nWith Clean mode you can talk naturally, including the pauses and the corrections, and still send something that looks considered.\n\n## A simple way to try it\n\nNext time you need to send a quick update to your team:\n\n1. Start dictating with LemmeType.\n2. Say it the way you'd say it out loud, without worrying about the ums or getting the details right first time.\n3. If you get something wrong, just say \"no wait\" and the right version.\n4. Read the result once and send.\n\nYou'll notice you stop rehearsing sentences in your head before speaking. That's the point: say it messy, send it clean.\n\nLemmeType is on the App Store for iPhone and iPad.",
+    "claimIds": [
+      "C1",
+      "C2",
+      "C3"
+    ]
+  }
+}

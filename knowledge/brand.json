@@ -1,0 +1,18 @@
+{
+  "name": "LemmeType",
+  "website": "https://www.lemmetype.com",
+  "appStoreId": "6836193229",
+  "colors": {
+    "teal": "#03A58D",
+    "deepTeal": "#02705F",
+    "ink": "#0A1A17",
+    "muted": "#5B6B67",
+    "mint": "#EEF5F3",
+    "white": "#FFFFFF"
+  },
+  "gradient": "linear-gradient(120deg, #02705F 0%, #03A58D 100%)",
+  "fonts": { "latin": "Inter", "hi": "Noto Sans Devanagari", "kn": "Noto Sans Kannada", "te": "Noto Sans Telugu" },
+  "audience": "Indian working professionals who speak their mother tongue but must write English at work",
+  "voice": "Warm, practical, a little playful; never hype. Code-mixed: on language videos, open with one line in that language, then English.",
+  "languages": ["hi", "kn", "te"]
+}
